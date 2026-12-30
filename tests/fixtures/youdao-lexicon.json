@@ -1,0 +1,319 @@
+{
+  "note": "Trimmed Youdao jsonapi responses captured 2026-12-22 for offline lexicon tests; only fields consumed by server/lexicon.mjs.",
+  "entries": {
+    "hanzi:豆": {
+      "newhh": {
+        "dataList": [
+          {
+            "sense": [
+              {
+                "def": [
+                  "古代盛食物用的器皿，形状像高脚盘，大多有盖。"
+                ],
+                "cat": "名词"
+              },
+              {
+                "def": [
+                  "姓。"
+                ],
+                "cat": "名词"
+              },
+              {
+                "def": [
+                  "豆子"
+                ],
+                "examples": [
+                  "绿<self>豆</self>",
+                  "<self>豆</self>油。"
+                ],
+                "cat": "名词"
+              },
+              {
+                "def": [
+                  "形状像豆粒的东西"
+                ],
+                "examples": [
+                  "花生<self>豆</self>",
+                  "咖啡<self>豆</self>。"
+                ],
+                "cat": "名词"
+              }
+            ]
+          }
+        ]
+      },
+      "blng_sents_part": {
+        "sentence-pair": [
+          {
+            "sentence": "黑眼豆是很多非洲国家的重要作物。",
+            "sentence-translation": "Cowpeas are an important crop in many African countries."
+          },
+          {
+            "sentence": "我的两个儿子分享一份最爱的食物-花豆。",
+            "sentence-translation": "My two sons share a favourite food – pinto beans."
+          },
+          {
+            "sentence": "咖啡豆接着被磨碎、包装，以研磨咖啡销售。",
+            "sentence-translation": "The beans are then ground and packaged for sale as ground coffee."
+          }
+        ]
+      }
+    },
+    "hanzi:长": {
+      "newhh": {
+        "dataList": [
+          {
+            "sense": [
+              {
+                "def": [
+                  "从一端到另一端的距离大（跟“短”相对）"
+                ],
+                "examples": [
+                  "这座桥很<self>长</self>",
+                  "<self>长</self>途。"
+                ],
+                "cat": "形容词"
+              },
+              {
+                "def": [
+                  "某段时间的起讫点之间的距离大"
+                ],
+                "examples": [
+                  "时间拖得太<self>长</self>",
+                  "日久天<self>长</self>。"
+                ],
+                "cat": "形容词"
+              },
+              {
+                "def": [
+                  "长度"
+                ],
+                "examples": [
+                  "全<self>长</self>十多公里",
+                  "周<self>长</self>。"
+                ],
+                "cat": "名词"
+              },
+              {
+                "def": [
+                  "优点；长处"
+                ],
+                "examples": [
+                  "扬<self>长</self>避短",
+                  "特<self>长</self>。"
+                ],
+                "cat": "名词"
+              },
+              {
+                "def": [
+                  "在某方面有特长"
+                ],
+                "examples": [
+                  "<self>长</self>于篆刻",
+                  "一无所<self>长</self>。"
+                ],
+                "cat": "动词"
+              },
+              {
+                "def": [
+                  "剩余的；多余的（旧读zhàng）"
+                ],
+                "examples": [
+                  "身无<self>长</self>物。"
+                ],
+                "cat": "形容词"
+              },
+              {
+                "def": [
+                  "姓。"
+                ],
+                "cat": "名词"
+              }
+            ]
+          }
+        ]
+      },
+      "blng_sents_part": {
+        "sentence-pair": [
+          {
+            "sentence": "说来话长。我从哪儿说起呢？",
+            "sentence-translation": "It's a long story. Where shall I start?"
+          },
+          {
+            "sentence": "她褐色的大眼睛周围有一圈特别长的睫毛。",
+            "sentence-translation": "Her eyes were large and brown and fringed with incredibly long lashes."
+          },
+          {
+            "sentence": "我是怎么想的？说来话长，你有工夫听吗？",
+            "sentence-translation": "What do I think about it? How long have you got?"
+          }
+        ]
+      }
+    },
+    "hanzi:苹果": {
+      "newhh": {
+        "dataList": [
+          {
+            "sense": [
+              {
+                "def": [
+                  "落叶乔木，叶子椭圆形。花白色带有红晕。果实也叫苹果，圆形，味甜，是常见水果。"
+                ],
+                "cat": "名词"
+              }
+            ]
+          }
+        ]
+      },
+      "blng_sents_part": {
+        "sentence-pair": [
+          {
+            "sentence": "她文雅地咬了一小口苹果。",
+            "sentence-translation": "She took a dainty little bite of the apple."
+          },
+          {
+            "sentence": "树上都挂满了苹果。",
+            "sentence-translation": "The trees were laden with apples."
+          },
+          {
+            "sentence": "这苹果尝起来跟我记忆中的完全一样–味道十足，酸中带甜。",
+            "sentence-translation": "The apple tasted just as I remembered – sharp, sour, yet sweet."
+          }
+        ]
+      }
+    },
+    "english:orange": {
+      "ec": {
+        "word": [
+          {
+            "trs": [
+              {
+                "tr": [
+                  {
+                    "l": {
+                      "i": [
+                        "n. 橙，柑橘；橙色，橘黄色；橙汁，橘汁饮料；橙树，橘树；橙黄色蝴蝶；（Orange）（美、法、俄、英）奥林奇（人名）；奥兰治（地名）"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "tr": [
+                  {
+                    "l": {
+                      "i": [
+                        "adj. 橙红色的，橘黄色的；奥兰治党或社团的"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "blng_sents_part": {
+        "sentence-pair": [
+          {
+            "sentence": "I plucked an orange from the tree.",
+            "sentence-translation": "我从树上摘了一个橙子。"
+          },
+          {
+            "sentence": "Would you care for some orange juice?",
+            "sentence-translation": "你想要些橙汁吗？"
+          },
+          {
+            "sentence": "The setting sun cast an orange glow over the mountains.",
+            "sentence-translation": "橘红色的夕阳辉映着群山。"
+          }
+        ]
+      }
+    },
+    "english:banana": {
+      "ec": {
+        "word": [
+          {
+            "trs": [
+              {
+                "tr": [
+                  {
+                    "l": {
+                      "i": [
+                        "n. 香蕉；香蕉树；（Banana）巴纳纳（姓氏）"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "tr": [
+                  {
+                    "l": {
+                      "i": [
+                        "adj. （非正式，通常作 bananas）愚蠢的，发狂的"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "blng_sents_part": {
+        "sentence-pair": [
+          {
+            "sentence": "He slipped on a banana skin.",
+            "sentence-translation": "他踩在香蕉皮上滑倒了。"
+          },
+          {
+            "sentence": "You slip on the banana skin.",
+            "sentence-translation": "你被香蕉皮滑到了。"
+          },
+          {
+            "sentence": "The banana smells good.",
+            "sentence-translation": "这个香蕉闻起来很香。"
+          }
+        ]
+      }
+    },
+    "english:tiger": {
+      "ec": {
+        "word": [
+          {
+            "trs": [
+              {
+                "tr": [
+                  {
+                    "l": {
+                      "i": [
+                        "n. 老虎；凶暴的人（也指勇猛的人）；Tiger 用作人名或绰号，可译作泰格（英）、蒂热（法）、蒂格（瑞典）"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "blng_sents_part": {
+        "sentence-pair": [
+          {
+            "sentence": "The tiger prowled through the undergrowth.",
+            "sentence-translation": "老虎悄然穿过矮树丛。"
+          },
+          {
+            "sentence": "She'll fight like a tiger to protect her children.",
+            "sentence-translation": "她为了保护孩子，可以凶得像只老虎。"
+          },
+          {
+            "sentence": "This valley is one of the last strongholds of the Siberian tiger.",
+            "sentence-translation": "这条山谷是西伯利亚虎最后的几个主要栖息地之一。"
+          }
+        ]
+      }
+    }
+  }
+}
